@@ -1,9 +1,13 @@
 .canvas-container {
-  position: relative;
+  position: fixed;
+  top: 0;
+  left: 0;
   width: 100%;
-  height: 100vh;
+  height: 100%;
   overflow: hidden;
   background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); /* Deep dark gradient */
+  border-bottom-left-radius: 10px; /* Bordes redondeados */
+  border-bottom-right-radius: 10px; /* Bordes redondeados */
 }
 
 .three-canvas {
@@ -34,7 +38,7 @@
   font-weight: 700;
   text-shadow: 0 4px 6px rgba(0,0,0,0.3);
   letter-spacing: -0.02em;
-  background: linear-gradient(to right, #fff, #a5b4fc);
+  background: linear-gradient(to right, #f03636, #a5b4fc);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
